@@ -20,6 +20,7 @@
 | Project | Description | Status |
 | --- | --- | --- |
 | **Dantri Web** | A bilingual (ES/EN) link hub for DantriVT, with social cards and recent TikTok and YouTube videos. Built with SvelteKit and Supabase. | In development |
+| **lib-icons** | Internal SVG icon library with Svelte 5 components. | Internal |
 
 ## Principles
 
